@@ -66,3 +66,7 @@ We will compare manual listing preparation with Cardo-assisted preparation using
 | Manual effort | Number of fields requiring correction or clarification |
 
 Cardo is expected to reduce listing preparation time and the number of errors without compromising the factual accuracy of the information provided. More specific metric requirements will be defined later.
+
+## Checkpoint 2: Context Assembly
+
+See [Cardo Context Agent](./docs/context-agent.md) for the proposed tool-calling component and [evaluation protocol](./docs/evaluation.md) for routing metrics. This checkpoint evaluates context selection independently of the full product metrics above.

@@ -1,0 +1,189 @@
+[
+  {
+    "name": "search_categories",
+    "description": "Find candidate categories by product name when a category reference is unknown.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "marketplace": {
+          "type": "string",
+          "enum": [
+            "wildberries",
+            "ozon"
+          ]
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "marketplace",
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_category_attributes",
+    "description": "Retrieve attributes for a known category; use to resolve unknown attribute IDs.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "marketplace": {
+          "type": "string",
+          "enum": [
+            "wildberries",
+            "ozon"
+          ]
+        },
+        "category_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "required_only": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "marketplace",
+        "category_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_attribute_values",
+    "description": "Retrieve available dictionary values or explicitly documented constraints for a known attribute. Never infer numeric ranges.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "marketplace": {
+          "type": "string",
+          "enum": [
+            "wildberries",
+            "ozon"
+          ]
+        },
+        "category_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribute_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "query": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "default": null
+        }
+      },
+      "required": [
+        "marketplace",
+        "category_id",
+        "attribute_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_marketplace_rules",
+    "description": "Retrieve structured listing rules, not general marketplace policies.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "marketplace": {
+          "type": "string",
+          "enum": [
+            "wildberries",
+            "ozon"
+          ]
+        },
+        "section": {
+          "type": "string",
+          "enum": [
+            "title",
+            "description",
+            "keywords",
+            "attributes",
+            "general",
+            "all"
+          ]
+        },
+        "category_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "default": null
+        }
+      },
+      "required": [
+        "marketplace",
+        "section"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_documents",
+    "description": "Search official documents for policy or procedure questions beyond structured listing rules or to discover a document section.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "marketplace": {
+          "type": "string",
+          "enum": [
+            "wildberries",
+            "ozon"
+          ]
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "marketplace",
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_document_section",
+    "description": "Retrieve an exact known section using references from context or search results.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "marketplace": {
+          "type": "string",
+          "enum": [
+            "wildberries",
+            "ozon"
+          ]
+        },
+        "document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "marketplace",
+        "document_id",
+        "section_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

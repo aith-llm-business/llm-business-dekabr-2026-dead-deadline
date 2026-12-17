@@ -40,3 +40,9 @@ Routine implementation, bug fixes, and experiments within the agreed scope do no
 - Follow existing repository conventions and document significant decisions and assumptions.
 - Add or update relevant tests and run available checks. Report checks that could not be run.
 - Do not invent unagreed requirements, dependencies, or setup commands. Ask the team when a decision requires approval or requirements are materially ambiguous.
+
+## Checkpoint 2
+
+- For context-agent tasks, follow [the agent specification](./docs/context-agent.md), [tool contracts](./schemas/tools.json), and [evaluation protocol](./docs/evaluation.md).
+- Keep routing evaluation separate from final listing generation. Do not fabricate benchmark results or silently repair model calls before scoring.
+- Treat proposed document retrieval beyond listing requirements as pending team approval; do not extend the product MVP implicitly.
