@@ -1,0 +1,708 @@
+{
+  "overall": {
+    "N": 300,
+    "T": 255,
+    "C": 254,
+    "A": 253,
+    "TSA": {
+      "correct": 290,
+      "total": 300,
+      "value": 0.9666666666666667
+    },
+    "APA": {
+      "correct": 253,
+      "total": 254,
+      "value": 0.9960629921259843
+    },
+    "FMR": {
+      "correct": 289,
+      "total": 300,
+      "value": 0.9633333333333334
+    },
+    "tool_selection_only": {
+      "correct": 254,
+      "total": 255,
+      "value": 0.996078431372549
+    },
+    "full_calls_only": {
+      "correct": 253,
+      "total": 255,
+      "value": 0.9921568627450981
+    },
+    "errors": {
+      "wrong_route": 10,
+      "ok": 289,
+      "wrong_arguments_or_control_fields": 1
+    }
+  },
+  "by_tool": {
+    "clarification_required": {
+      "N": 30,
+      "T": 0,
+      "C": 0,
+      "A": 0,
+      "TSA": {
+        "correct": 21,
+        "total": 30,
+        "value": 0.7
+      },
+      "APA": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "FMR": {
+        "correct": 21,
+        "total": 30,
+        "value": 0.7
+      },
+      "tool_selection_only": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "full_calls_only": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "errors": {
+        "wrong_route": 9,
+        "ok": 21
+      }
+    },
+    "get_attribute_values": {
+      "N": 30,
+      "T": 30,
+      "C": 30,
+      "A": 30,
+      "TSA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 30
+      }
+    },
+    "get_category_attributes": {
+      "N": 90,
+      "T": 90,
+      "C": 90,
+      "A": 90,
+      "TSA": {
+        "correct": 90,
+        "total": 90,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 90,
+        "total": 90,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 90,
+        "total": 90,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 90,
+        "total": 90,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 90,
+        "total": 90,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 90
+      }
+    },
+    "get_document_section": {
+      "N": 15,
+      "T": 15,
+      "C": 14,
+      "A": 14,
+      "TSA": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "APA": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "tool_selection_only": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "full_calls_only": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "errors": {
+        "ok": 14,
+        "wrong_route": 1
+      }
+    },
+    "get_marketplace_rules": {
+      "N": 30,
+      "T": 30,
+      "C": 30,
+      "A": 30,
+      "TSA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 30
+      }
+    },
+    "no_tool_required": {
+      "N": 15,
+      "T": 0,
+      "C": 0,
+      "A": 0,
+      "TSA": {
+        "correct": 15,
+        "total": 15,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "FMR": {
+        "correct": 15,
+        "total": 15,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "full_calls_only": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "errors": {
+        "ok": 15
+      }
+    },
+    "search_categories": {
+      "N": 75,
+      "T": 75,
+      "C": 75,
+      "A": 75,
+      "TSA": {
+        "correct": 75,
+        "total": 75,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 75,
+        "total": 75,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 75,
+        "total": 75,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 75,
+        "total": 75,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 75,
+        "total": 75,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 75
+      }
+    },
+    "search_documents": {
+      "N": 15,
+      "T": 15,
+      "C": 15,
+      "A": 14,
+      "TSA": {
+        "correct": 15,
+        "total": 15,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "FMR": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "tool_selection_only": {
+        "correct": 15,
+        "total": 15,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "errors": {
+        "ok": 14,
+        "wrong_arguments_or_control_fields": 1
+      }
+    }
+  },
+  "by_scenario": {
+    "attribute_values": {
+      "N": 30,
+      "T": 30,
+      "C": 30,
+      "A": 30,
+      "TSA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 30
+      }
+    },
+    "attributes_all": {
+      "N": 30,
+      "T": 30,
+      "C": 30,
+      "A": 30,
+      "TSA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 30
+      }
+    },
+    "attributes_required": {
+      "N": 30,
+      "T": 30,
+      "C": 30,
+      "A": 30,
+      "TSA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 30
+      }
+    },
+    "category_before_attributes": {
+      "N": 30,
+      "T": 30,
+      "C": 30,
+      "A": 30,
+      "TSA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 30
+      }
+    },
+    "category_search": {
+      "N": 45,
+      "T": 45,
+      "C": 45,
+      "A": 45,
+      "TSA": {
+        "correct": 45,
+        "total": 45,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 45,
+        "total": 45,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 45,
+        "total": 45,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 45,
+        "total": 45,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 45,
+        "total": 45,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 45
+      }
+    },
+    "clarification": {
+      "N": 30,
+      "T": 0,
+      "C": 0,
+      "A": 0,
+      "TSA": {
+        "correct": 21,
+        "total": 30,
+        "value": 0.7
+      },
+      "APA": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "FMR": {
+        "correct": 21,
+        "total": 30,
+        "value": 0.7
+      },
+      "tool_selection_only": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "full_calls_only": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "errors": {
+        "wrong_route": 9,
+        "ok": 21
+      }
+    },
+    "documents_search": {
+      "N": 15,
+      "T": 15,
+      "C": 15,
+      "A": 14,
+      "TSA": {
+        "correct": 15,
+        "total": 15,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "FMR": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "tool_selection_only": {
+        "correct": 15,
+        "total": 15,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "errors": {
+        "ok": 14,
+        "wrong_arguments_or_control_fields": 1
+      }
+    },
+    "documents_section": {
+      "N": 15,
+      "T": 15,
+      "C": 14,
+      "A": 14,
+      "TSA": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "APA": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "tool_selection_only": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "full_calls_only": {
+        "correct": 14,
+        "total": 15,
+        "value": 0.9333333333333333
+      },
+      "errors": {
+        "ok": 14,
+        "wrong_route": 1
+      }
+    },
+    "no_tool": {
+      "N": 15,
+      "T": 0,
+      "C": 0,
+      "A": 0,
+      "TSA": {
+        "correct": 15,
+        "total": 15,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "FMR": {
+        "correct": 15,
+        "total": 15,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "full_calls_only": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "errors": {
+        "ok": 15
+      }
+    },
+    "resolve_attribute": {
+      "N": 30,
+      "T": 30,
+      "C": 30,
+      "A": 30,
+      "TSA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 30
+      }
+    },
+    "rules": {
+      "N": 30,
+      "T": 30,
+      "C": 30,
+      "A": 30,
+      "TSA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "APA": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "FMR": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "tool_selection_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "full_calls_only": {
+        "correct": 30,
+        "total": 30,
+        "value": 1.0
+      },
+      "errors": {
+        "ok": 30
+      }
+    }
+  },
+  "usage": {
+    "reported_responses": 300,
+    "prompt_tokens": 504569,
+    "completion_tokens": 21169,
+    "total_tokens": 525738,
+    "prompt_cache_hit_tokens": 450304,
+    "prompt_cache_miss_tokens": 54265
+  },
+  "returned_models": [
+    "deepseek-flash"
+  ],
+  "complete": true,
+  "requested_count": 300,
+  "halted": false
+}

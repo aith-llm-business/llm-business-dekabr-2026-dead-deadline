@@ -70,3 +70,21 @@ Cardo - сервис подготовки карточек товаров для
 ## Чекпоинт 2: сборка контекста
 
 См. [Cardo Context Agent](./docs/context-agent.ru.md) и [протокол оценки](./docs/evaluation.ru.md). На этом этапе выбор контекста оценивается отдельно от метрик продукта выше.
+
+Проведение smoke-теста: 
+
+```
+python run_experiment.py --model deepseek-flash --split dev --out runs/dev
+```
+
+Проведение основного эксперимента: 
+
+```
+python run_experiment.py --model deepseek-flash --split test --confirm-test --out runs/test
+```
+
+Проведение стресс-теста:
+
+```
+python run_experiment.py --model deepseek-flash --split stress --out runs/stress
+```

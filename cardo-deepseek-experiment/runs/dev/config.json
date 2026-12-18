@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "split": "dev",
+  "requested_count": 100,
+  "dataset_sha256": "059c137e4271cc9f9efc164b1ca58556aab3041d973d0d1320ac0cda3a044a42",
+  "prompt_sha256": "55303493d9e6af613f5b8ac9e85d79acc40108c9e09add61d2498aa5854f6f14",
+  "schemas_sha256": {
+    "decision.schema.json": "4084a80fa2f65c4b47607c6227e16291e9749418a0eb9489ec2c2fbc81c02f65",
+    "request.schema.json": "72b0ad8495197457a37d40c883623d14478da264597c75e025c7c6f7bc3354c5",
+    "tools.json": "b7ffdd4c3956441c979ec8af356a1281eaf6dc80b6b8d7da8d0568c60f5f369e"
+  },
+  "temperature": 0,
+  "thinking": "disabled",
+  "max_tokens": 1024,
+  "tool_choice": "auto",
+  "timeout": 90,
+  "retries": 0,
+  "started_at": "2026-12-18T19:44:18.728366+00:00",
+  "endpoint": "https://api.deepseek.com/chat/completions"
+}
