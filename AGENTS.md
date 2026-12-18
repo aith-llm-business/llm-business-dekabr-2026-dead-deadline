@@ -1,42 +1,33 @@
 # AGENTS.md
 
-## Project context and documentation
+## Project context
 
-- Read [README.md](./README.md) before working on the project. It defines the business problem, workflows, MVP scope, and evaluation metrics.
-- English documentation is the source of truth. Russian translations (`*.ru.md`) are for human readers; do not load them unless explicitly requested or needed to update or verify a translation.
-- Keep corresponding translations synchronized in the same pull request when canonical documentation changes.
+- Read README.md before working on the project.
+- Follow the agent specification, tool schemas,
+  and evaluation protocol in docs/ and schemas/.
+- English documentation is the source of truth.
 
-## Project boundaries
+## Development rules
 
-- Implement only functionality within the MVP defined in README.md.
-- Preserve manual editing and seller approval before export, including after moderation-related revisions. Do not automate publication.
-- Do not invent factual product attributes or claims. Flag missing, uncertain, or conflicting information for seller review.
-- Use deterministic checks for formal marketplace requirements where possible. Do not claim that validation guarantees marketplace approval.
-- Keep customer-facing listing content in Russian unless another language is explicitly required.
+- Stay within the agreed MVP scope.
+- Preserve existing public interfaces unless
+  changes are approved by the team.
+- Do not invent product attributes or marketplace
+  requirements.
+- Never commit API keys, tokens or secrets.
+- Add tests for changed functionality.
 
-## Data and ML evaluation
+## ML and evaluation
 
-- Use public data permitted for the intended use, official marketplace documentation, authorized product data, and synthetic data.
-- Do not use personal, confidential, or internal corporate data without appropriate authorization. Never commit secrets, API keys, or access tokens.
-- Ensure synthetic data reflects realistic business scenarios. Do not use the same class of models for synthetic data generation and the main solution; ask the team to clarify the boundary if needed.
-- Prevent data leakage between training, development, and test datasets where applicable.
-- Use the evaluation metrics defined in README.md. Record model and prompt versions, evaluation data, and relevant experiment settings. Do not fabricate results.
+- Preserve separation between development,
+  test and stress datasets.
+- Do not optimize prompts against held-out data.
+- Do not fabricate experiment results.
+- Record model, prompt and dataset versions.
+- Calculate evaluation metrics deterministically.
 
-## Changes requiring team approval
+## Data
 
-Obtain approval before changing:
-
-- The business problem, MVP scope, or supported marketplaces and categories.
-- The technology stack, core architecture, or primary ML approach in a material way.
-- External data sources, paid services, or third-party API integrations.
-- Core evaluation metrics or methodology.
-- Public component interfaces or repository structure in a material way.
-
-Routine implementation, bug fixes, and experiments within the agreed scope do not require separate approval.
-
-## Development workflow
-
-- Keep changes focused on the assigned task and preserve unrelated work.
-- Follow existing repository conventions and document significant decisions and assumptions.
-- Add or update relevant tests and run available checks. Report checks that could not be run.
-- Do not invent unagreed requirements, dependencies, or setup commands. Ask the team when a decision requires approval or requirements are materially ambiguous.
+- Use only authorized data sources.
+- Distinguish observed product attributes
+  from official marketplace requirements.
