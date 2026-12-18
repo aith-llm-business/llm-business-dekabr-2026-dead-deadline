@@ -1,0 +1,23 @@
+{
+  "source_sha256": "f76889ce5e28fc1ebb3db0416ac87b419466ab7d062515967ad45f6ee5251ff2",
+  "profile_sha256": "1e3b8caf5b0fab4243bb0db6f1a069d8f3b01af3b4db95f0dd396a57e69bc0e3",
+  "replaced_primary_cases": [
+    {
+      "id": "ozon-test-0189",
+      "old_attribute": "вид массажного коврика",
+      "replacement": "материал"
+    },
+    {
+      "id": "ozon-test-0163",
+      "old_attribute": "покрытие/обработка",
+      "replacement": "проба"
+    },
+    {
+      "id": "ozon-test-0165",
+      "old_attribute": "вид подошвы",
+      "replacement": "пол"
+    }
+  ],
+  "registry": "core for dev/test, rare fallback retained for stress",
+  "status": "draft_pending_independent_review"
+}
