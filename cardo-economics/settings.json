@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-26",
+  "models": {
+    "qwen": {
+      "model": "qwen/qwen3.6-27b",
+      "provider": "OpenRouter/DeepInfra",
+      "rates": [
+        0.32,
+        0.32,
+        3.2
+      ],
+      "fixed": 0,
+      "source": "https://openrouter.ai/qwen/qwen3.6-27b"
+    },
+    "gemma": {
+      "model": "google/gemma-3-12b-it",
+      "provider": "OpenRouter/DeepInfra",
+      "rates": [
+        0.05,
+        0.05,
+        0.15
+      ],
+      "fixed": 0,
+      "source": "https://openrouter.ai/google/gemma-3-12b-it"
+    },
+    "deepseek": {
+      "model": "deepseek-flash",
+      "provider": "DeepSeek V4.1 Flash 1214",
+      "rates": [
+        0.15,
+        0.003,
+        0.6
+      ],
+      "peak": [
+        0.3,
+        0.006,
+        1.2
+      ],
+      "fixed": 0,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/"
+    }
+  },
+  "server": {
+    "purchase": 2999.99,
+    "months": 36,
+    "hosting": 25,
+    "maintenance": 35,
+    "usd_kwh": 0.15,
+    "idle_kw": 0.08,
+    "busy_kw": 0.55,
+    "hours": 720,
+    "peak_factor": 3,
+    "availability": 0.9,
+    "prefill": 1500,
+    "decode": 32,
+    "overhead_s": 0.15,
+    "context": 8192,
+    "model": "Qwen3.6-27B Q4_K_M",
+    "benchmark": "https://arxiv.org/pdf/2612.13627#page=16"
+  },
+  "pilot": 3000,
+  "wait_s": 12,
+  "external_per_run": 0,
+  "retries": 1,
+  "timeout": 60,
+  "max_tokens": 1000
+}
