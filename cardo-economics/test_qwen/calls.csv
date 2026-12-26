@@ -1,0 +1,498 @@
+model,id,attempt,utc,seconds,status,input,cached,output,returned,provider,fingerprint,usd,basis
+qwen,ozon-test-0268,1,2026-12-26T00:41:14.442716+00:00,1.0557354004122317,ok,320,0,11,qwen/qwen3.6-27b,DeepInfra,,0.0001376,provider
+qwen,ozon-test-0282,1,2026-12-26T00:41:17.902146+00:00,1.2646071999333799,ok,325,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001088,provider
+qwen,ozon-test-0177,1,2026-12-26T00:41:19.729007+00:00,1.414963100105524,ok,469,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000145664,provider
+qwen,ozon-test-0285,1,2026-12-26T00:41:21.648949+00:00,1.528990099672228,ok,288,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000101888,provider
+qwen,ozon-test-0117,1,2026-12-26T00:41:25.946850+00:00,0.7692614002153277,ok,418,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016576,provider
+qwen,ozon-test-0128,1,2026-12-26T00:41:27.320392+00:00,0.9009056999348104,ok,354,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000116224,provider
+qwen,ozon-test-0083,1,2026-12-26T00:41:28.769849+00:00,0.8328005997464061,ok,429,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016928,provider
+qwen,ozon-test-0106,1,2026-12-26T00:41:32.918415+00:00,1.3482416998595,ok,536,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000162816,provider
+qwen,ozon-test-0091,1,2026-12-26T00:41:34.905292+00:00,0.8551584002561867,ok,465,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001808,provider
+qwen,ozon-test-0274,1,2026-12-26T00:41:36.307741+00:00,0.9052455998025835,ok,331,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00013792,provider
+qwen,ozon-test-0186,1,2026-12-26T00:41:40.730937+00:00,0.9394982997328043,ok,460,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0002688,provider
+qwen,ozon-test-0138,1,2026-12-26T00:41:42.217640+00:00,1.15612250007689,invalid_response,362,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00014784,provider
+qwen,ozon-test-0138,2,2026-12-26T00:41:44.374828+00:00,1.9090990000404418,invalid_response,362,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000118272,provider
+qwen,ozon-test-0093,1,2026-12-26T00:41:48.329355+00:00,0.9131221999414265,ok,433,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000136448,provider
+qwen,ozon-test-0259,1,2026-12-26T00:41:51.646407+00:00,0.8414498004131019,ok,342,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00014464,provider
+qwen,ozon-test-0143,1,2026-12-26T00:41:53.157879+00:00,1.0997954001650214,ok,377,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000122112,provider
+qwen,ozon-test-0103,1,2026-12-26T00:41:56.348931+00:00,0.8402926996350288,ok,546,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00020672,provider
+qwen,ozon-test-0140,1,2026-12-26T00:42:01.033999+00:00,1.3256679996848106,ok,345,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00011392,provider
+qwen,ozon-test-0191,1,2026-12-26T00:42:02.936530+00:00,0.878046200145036,ok,485,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001872,provider
+qwen,ozon-test-0258,1,2026-12-26T00:42:04.369953+00:00,0.8639226998202503,ok,315,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001992,provider
+qwen,ozon-test-0263,1,2026-12-26T00:42:09.149449+00:00,1.1577745997346938,ok,313,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000108288,provider
+qwen,ozon-test-0270,1,2026-12-26T00:42:10.920024+00:00,1.4012317997403443,ok,320,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00010752,provider
+qwen,ozon-test-0085,1,2026-12-26T00:42:12.919179+00:00,1.3881251001730561,ok,413,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000131328,provider
+qwen,ozon-test-0125,1,2026-12-26T00:42:16.955385+00:00,0.8503904002718627,ok,462,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017984,provider
+qwen,ozon-test-0149,1,2026-12-26T00:42:18.463986+00:00,0.9575605001300573,ok,476,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00027648,provider
+qwen,ozon-test-0127,1,2026-12-26T00:42:20.585126+00:00,0.7431918000802398,ok,433,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000136448,provider
+qwen,ozon-test-0087,1,2026-12-26T00:42:23.661668+00:00,1.6982165998779237,ok,454,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000141824,provider
+qwen,ozon-test-0090,1,2026-12-26T00:42:25.990686+00:00,1.4146549999713898,ok,393,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000126208,provider
+qwen,ozon-test-0151,1,2026-12-26T00:42:27.985821+00:00,1.473239399958402,invalid_response,500,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001536,provider
+qwen,ozon-test-0151,2,2026-12-26T00:42:30.460187+00:00,0.9240127000957727,invalid_response,500,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001536,provider
+qwen,ozon-test-0161,1,2026-12-26T00:42:35.377441+00:00,2.035963900387287,ok,489,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000150784,provider
+qwen,ozon-test-0132,1,2026-12-26T00:42:38.073960+00:00,1.334212599787861,ok,476,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000147456,provider
+qwen,ozon-test-0193,1,2026-12-26T00:42:39.959940+00:00,1.7588447998277843,ok,473,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000146688,provider
+qwen,ozon-test-0119,1,2026-12-26T00:42:44.113109+00:00,0.7983050998300314,ok,434,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00025632,provider
+qwen,ozon-test-0082,1,2026-12-26T00:42:45.570497+00:00,0.8636283995583653,ok,359,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000117504,provider
+qwen,ozon-test-0271,1,2026-12-26T00:42:46.989204+00:00,1.4513826998881996,ok,328,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000112128,provider
+qwen,ozon-test-0144,1,2026-12-26T00:42:52.248377+00:00,0.7837855997495353,ok,347,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00014304,provider
+qwen,ozon-test-0094,1,2026-12-26T00:42:53.654812+00:00,1.0817851000465453,ok,662,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00024384,provider
+qwen,ozon-test-0180,1,2026-12-26T00:42:55.280068+00:00,1.2204971997998655,ok,472,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000146432,provider
+qwen,ozon-test-0171,1,2026-12-26T00:42:58.781057+00:00,1.7116167997010052,ok,434,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000136704,provider
+qwen,ozon-test-0273,1,2026-12-26T00:43:01.057456+00:00,1.4412494995631278,ok,289,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000102144,provider
+qwen,ozon-test-0141,1,2026-12-26T00:43:03.416048+00:00,1.0743582001887262,invalid_response,360,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00011776,provider
+qwen,ozon-test-0141,2,2026-12-26T00:43:05.491443+00:00,1.0796698001213372,invalid_response,360,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001472,provider
+qwen,ozon-test-0169,1,2026-12-26T00:43:10.369734+00:00,1.1452465001493692,ok,393,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000126208,provider
+qwen,ozon-test-0155,1,2026-12-26T00:43:12.158866+00:00,1.3649142999202013,ok,452,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000141312,provider
+qwen,ozon-test-0104,1,2026-12-26T00:43:14.165131+00:00,1.365624099969864,ok,349,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000114944,provider
+qwen,ozon-test-0118,1,2026-12-26T00:43:17.877305+00:00,1.683362899813801,ok,478,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000147968,provider
+qwen,ozon-test-0084,1,2026-12-26T00:43:20.168127+00:00,0.7923321998678148,ok,458,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017856,provider
+qwen,ozon-test-0175,1,2026-12-26T00:43:21.516291+00:00,0.7856656997464597,ok,420,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0002496,provider
+qwen,ozon-test-0281,1,2026-12-26T00:43:24.594343+00:00,0.7956091999076307,ok,285,0,11,qwen/qwen3.6-27b,DeepInfra,,0.0001264,provider
+qwen,ozon-test-0265,1,2026-12-26T00:43:25.975392+00:00,0.7871970999985933,ok,290,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000128,provider
+qwen,ozon-test-0172,1,2026-12-26T00:43:27.309549+00:00,0.740535699762404,ok,484,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00028032,provider
+qwen,ozon-test-0267,1,2026-12-26T00:43:30.884177+00:00,1.6941261999309063,ok,375,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00012416,provider
+qwen,ozon-test-0113,1,2026-12-26T00:43:33.179162+00:00,1.4034200999885798,ok,458,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000142848,provider
+qwen,ozon-test-0135,1,2026-12-26T00:43:35.148292+00:00,0.7786516998894513,ok,424,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016768,provider
+qwen,ozon-test-0145,1,2026-12-26T00:43:39.909556+00:00,0.8446730999276042,invalid_response,373,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00015136,provider
+qwen,ozon-test-0145,2,2026-12-26T00:43:41.755117+00:00,0.8502831002697349,invalid_response,373,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00022704,provider
+qwen,ozon-test-0129,1,2026-12-26T00:43:43.285527+00:00,0.8734401003457606,ok,442,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017344,provider
+qwen,ozon-test-0192,1,2026-12-26T00:43:45.526767+00:00,0.8190215998329222,ok,535,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0003048,provider
+qwen,ozon-test-0115,1,2026-12-26T00:43:49.316566+00:00,1.332410799805075,ok,420,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00013312,provider
+qwen,ozon-test-0188,1,2026-12-26T00:43:51.280472+00:00,1.3672803002409637,ok,400,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000128,provider
+qwen,ozon-test-0269,1,2026-12-26T00:43:53.177931+00:00,2.0965663995593786,ok,291,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000102656,provider
+qwen,ozon-test-0184,1,2026-12-26T00:43:57.811328+00:00,0.9104396002367139,ok,387,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000124672,provider
+qwen,ozon-test-0182,1,2026-12-26T00:43:59.458080+00:00,1.2048177001997828,ok,520,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00015872,provider
+qwen,ozon-test-0185,1,2026-12-26T00:44:01.575195+00:00,0.8454917999915779,ok,465,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001808,provider
+qwen,ozon-test-0164,1,2026-12-26T00:44:05.649360+00:00,0.8163501000963151,ok,408,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00024864,provider
+qwen,ozon-test-0078,1,2026-12-26T00:44:07.344754+00:00,0.9090446000918746,ok,508,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00019456,provider
+qwen,ozon-test-0275,1,2026-12-26T00:44:08.819776+00:00,0.8229759996756911,ok,319,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00013728,provider
+qwen,ozon-test-0276,1,2026-12-26T00:44:13.510926+00:00,0.8446806003339589,ok,318,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00013696,provider
+qwen,ozon-test-0120,1,2026-12-26T00:44:15.022471+00:00,1.680642900057137,ok,433,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000136448,provider
+qwen,ozon-test-0114,1,2026-12-26T00:44:17.214490+00:00,1.572243900038302,ok,445,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00013952,provider
+qwen,ozon-test-0257,1,2026-12-26T00:44:21.005365+00:00,0.7792731001973152,ok,292,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000102912,provider
+qwen,ozon-test-0157,1,2026-12-26T00:44:22.418577+00:00,0.7796407998539507,invalid_response,428,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016896,provider
+qwen,ozon-test-0157,2,2026-12-26T00:44:24.199227+00:00,0.8081725002266467,invalid_response,428,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016896,provider
+qwen,ozon-test-0097,1,2026-12-26T00:44:27.199620+00:00,0.8262449000030756,ok,928,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00049344,provider
+qwen,ozon-test-0079,1,2026-12-26T00:44:30.298289+00:00,0.7885971004143357,ok,483,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00018656,provider
+qwen,ozon-test-0136,1,2026-12-26T00:44:31.725581+00:00,0.7604950000531971,invalid_response,486,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00018752,provider
+qwen,ozon-test-0136,2,2026-12-26T00:44:33.486559+00:00,0.8552505001425743,invalid_response,486,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00028128,provider
+qwen,ozon-test-0278,1,2026-12-26T00:44:36.470022+00:00,0.8461609999649227,ok,331,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00013792,provider
+qwen,ozon-test-0092,1,2026-12-26T00:44:40.153983+00:00,1.6408024998381734,ok,444,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000139264,provider
+qwen,ozon-test-0142,1,2026-12-26T00:44:42.458960+00:00,1.3321259003132582,invalid_response,447,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000140032,provider
+qwen,ozon-test-0142,2,2026-12-26T00:44:44.791378+00:00,0.8811436998657882,invalid_response,447,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017504,provider
+qwen,ozon-test-0108,1,2026-12-26T00:44:47.776070+00:00,0.8680717996321619,ok,755,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0004104,provider
+qwen,ozon-test-0280,1,2026-12-26T00:44:51.024919+00:00,0.8988793999888003,ok,348,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00021984,provider
+qwen,ozon-test-0156,1,2026-12-26T00:44:52.527444+00:00,0.7674668999388814,invalid_response,432,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017024,provider
+qwen,ozon-test-0156,2,2026-12-26T00:44:54.295654+00:00,1.5920518999919295,invalid_response,432,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000136192,provider
+qwen,ozon-test-0189,1,2026-12-26T00:44:58.067787+00:00,0.9114886997267604,ok,471,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00027408,provider
+qwen,ozon-test-0154,1,2026-12-26T00:45:02.876717+00:00,0.9756054999306798,invalid_response,455,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00014208,provider
+qwen,ozon-test-0154,2,2026-12-26T00:45:04.852694+00:00,0.836183600127697,invalid_response,455,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001776,provider
+qwen,ozon-test-0123,1,2026-12-26T00:45:06.351059+00:00,1.0729700000956655,ok,582,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00021824,provider
+qwen,ozon-test-0264,1,2026-12-26T00:45:08.008458+00:00,0.9228719999082386,ok,288,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000101888,provider
+qwen,ozon-test-0122,1,2026-12-26T00:45:11.471062+00:00,0.8489544000476599,ok,491,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00018912,provider
+qwen,ozon-test-0283,1,2026-12-26T00:45:12.966847+00:00,0.7862987001426518,ok,362,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00015104,provider
+qwen,ozon-test-0266,1,2026-12-26T00:45:14.271214+00:00,1.6267498000524938,ok,324,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000108544,provider
+qwen,ozon-test-0152,1,2026-12-26T00:45:19.776251+00:00,1.2114291000179946,ok,437,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000137472,provider
+qwen,ozon-test-0077,1,2026-12-26T00:45:21.645969+00:00,1.3328132000751793,ok,451,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000141056,provider
+qwen,ozon-test-0126,1,2026-12-26T00:45:23.580787+00:00,0.9528908999636769,ok,430,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001696,provider
+qwen,ozon-test-0088,1,2026-12-26T00:45:27.197910+00:00,0.8593637999147177,ok,494,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00028512,provider
+qwen,ozon-test-0150,1,2026-12-26T00:45:28.690412+00:00,0.8707508002407849,invalid_response,387,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00015584,provider
+qwen,ozon-test-0150,2,2026-12-26T00:45:30.562033+00:00,1.391578400041908,invalid_response,387,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000124672,provider
+qwen,ozon-test-0279,1,2026-12-26T00:45:34.061612+00:00,0.745032100006938,ok,344,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00021792,provider
+qwen,ozon-test-0105,1,2026-12-26T00:45:37.155500+00:00,0.8899288000538945,ok,404,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016128,provider
+qwen,ozon-test-0095,1,2026-12-26T00:45:38.661524+00:00,1.290529000107199,ok,368,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000119808,provider
+qwen,ozon-test-0107,1,2026-12-26T00:45:40.514247+00:00,1.4759843000210822,ok,604,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000180224,provider
+qwen,ozon-test-0168,1,2026-12-26T00:45:44.410560+00:00,0.7814030000008643,ok,573,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00021536,provider
+qwen,ozon-test-0130,1,2026-12-26T00:45:45.971105+00:00,0.9991663997061551,ok,488,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000150528,provider
+qwen,ozon-test-0098,1,2026-12-26T00:45:47.522047+00:00,0.8031128998845816,ok,390,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001568,provider
+qwen,ozon-test-0166,1,2026-12-26T00:45:50.910767+00:00,0.7831903998740017,ok,443,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017376,provider
+qwen,ozon-test-0181,1,2026-12-26T00:45:52.276367+00:00,0.767017800360918,ok,381,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00015392,provider
+qwen,ozon-test-0284,1,2026-12-26T00:45:53.617958+00:00,0.7934288997203112,ok,370,0,11,qwen/qwen3.6-27b,DeepInfra,,0.0002304,provider
+qwen,ozon-test-0099,1,2026-12-26T00:45:57.571502+00:00,0.7817421997897327,ok,387,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00015584,provider
+qwen,ozon-test-0148,1,2026-12-26T00:45:58.984922+00:00,2.0402342001907527,invalid_response,444,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000139264,provider
+qwen,ozon-test-0148,2,2026-12-26T00:46:02.025334+00:00,1.0335579002276063,invalid_response,444,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000139264,provider
+qwen,ozon-test-0159,1,2026-12-26T00:46:05.137140+00:00,0.92617669980973,invalid_response,540,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016384,provider
+qwen,ozon-test-0159,2,2026-12-26T00:46:07.063589+00:00,0.8631420996971428,invalid_response,540,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0003072,provider
+qwen,ozon-test-0133,1,2026-12-26T00:46:13.473451+00:00,0.8479879000224173,ok,417,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016544,provider
+qwen,ozon-test-0183,1,2026-12-26T00:46:14.865138+00:00,1.312692299950868,ok,464,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000144384,provider
+qwen,ozon-test-0194,1,2026-12-26T00:46:16.717961+00:00,0.9344692998565733,ok,502,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00019264,provider
+qwen,ozon-test-0162,1,2026-12-26T00:46:21.727044+00:00,0.8651031004264951,invalid_response,591,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00022112,provider
+qwen,ozon-test-0162,2,2026-12-26T00:46:23.593238+00:00,1.5237657995894551,invalid_response,591,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000176896,provider
+qwen,ozon-test-0256,1,2026-12-26T00:46:25.688687+00:00,1.42583329975605,ok,294,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000103424,provider
+qwen,ozon-test-0158,1,2026-12-26T00:46:27.660564+00:00,0.8589197997935116,ok,400,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00024,provider
+qwen,ozon-test-0178,1,2026-12-26T00:46:30.797796+00:00,0.8119691996835172,ok,365,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0002232,provider
+qwen,ozon-test-0147,1,2026-12-26T00:46:33.881928+00:00,0.7768051996827126,invalid_response,427,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00025296,provider
+qwen,ozon-test-0147,2,2026-12-26T00:46:35.659180+00:00,1.489532900042832,invalid_response,427,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000134912,provider
+qwen,ozon-test-0076,1,2026-12-26T00:46:39.349175+00:00,1.1338990000076592,ok,491,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00028368,provider
+qwen,ozon-test-0163,1,2026-12-26T00:46:46.210149+00:00,0.9707806999795139,invalid_response,436,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000137216,provider
+qwen,ozon-test-0163,2,2026-12-26T00:46:48.181216+00:00,1.027020400390029,invalid_response,436,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000137216,provider
+qwen,ozon-test-0160,1,2026-12-26T00:46:49.908240+00:00,1.270609200000763,invalid_response,583,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000174848,provider
+qwen,ozon-test-0160,2,2026-12-26T00:46:52.179303+00:00,1.0181283997371793,invalid_response,583,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000174848,provider
+qwen,ozon-test-0146,1,2026-12-26T00:46:55.688229+00:00,1.5209655002690852,ok,410,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00013056,provider
+qwen,ozon-test-0153,1,2026-12-26T00:47:02.724297+00:00,1.5222485000267625,invalid_response,517,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000157952,provider
+qwen,ozon-test-0153,2,2026-12-26T00:47:05.246687+00:00,2.016293200198561,invalid_response,517,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000157952,provider
+qwen,ozon-test-0174,1,2026-12-26T00:47:08.159323+00:00,0.8493277998641133,ok,392,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00015744,provider
+qwen,ozon-test-0121,1,2026-12-26T00:47:09.607842+00:00,0.8122542998753488,ok,395,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001584,provider
+qwen,ozon-test-0167,1,2026-12-26T00:47:13.908262+00:00,1.416308700107038,ok,531,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000161536,provider
+qwen,ozon-test-0187,1,2026-12-26T00:47:15.926579+00:00,1.378953100182116,ok,486,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000150016,provider
+qwen,ozon-test-0176,1,2026-12-26T00:47:18.206816+00:00,0.7408409998752177,ok,430,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001696,provider
+qwen,ozon-test-0139,1,2026-12-26T00:47:23.622543+00:00,1.6813954999670386,invalid_response,561,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000169216,provider
+qwen,ozon-test-0139,2,2026-12-26T00:47:26.304121+00:00,1.0158040998503566,invalid_response,561,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000169216,provider
+qwen,ozon-test-0101,1,2026-12-26T00:47:27.908554+00:00,1.4122815998271108,ok,405,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00012928,provider
+qwen,ozon-test-0086,1,2026-12-26T00:47:29.866319+00:00,1.4578292001970112,ok,477,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000147712,provider
+qwen,ozon-test-0272,1,2026-12-26T00:47:34.027293+00:00,0.762274700216949,ok,316,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00013632,provider
+qwen,ozon-test-0080,1,2026-12-26T00:47:35.418774+00:00,0.8127919998951256,ok,433,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017056,provider
+qwen,ozon-test-0111,1,2026-12-26T00:47:36.784797+00:00,1.5780470999889076,ok,458,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000142848,provider
+qwen,ozon-test-0124,1,2026-12-26T00:47:40.732072+00:00,1.6350743998773396,ok,391,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000125696,provider
+qwen,ozon-test-0262,1,2026-12-26T00:47:43.054697+00:00,0.7783492002636194,ok,325,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000204,provider
+qwen,ozon-test-0110,1,2026-12-26T00:47:44.372297+00:00,1.0093151000328362,ok,486,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000150016,provider
+qwen,ozon-test-0100,1,2026-12-26T00:47:49.328930+00:00,1.0520587000064552,ok,651,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000192256,provider
+qwen,ozon-test-0089,1,2026-12-26T00:47:51.230510+00:00,0.738156299572438,ok,409,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016288,provider
+qwen,ozon-test-0165,1,2026-12-26T00:47:52.489342+00:00,0.7774143000133336,invalid_response,512,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00019584,provider
+qwen,ozon-test-0165,2,2026-12-26T00:47:54.267677+00:00,0.7980392999015749,invalid_response,512,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00029376,provider
+qwen,ozon-test-0190,1,2026-12-26T00:47:59.746789+00:00,0.7594230002723634,ok,370,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001504,provider
+qwen,ozon-test-0170,1,2026-12-26T00:48:01.253810+00:00,1.1837808997370303,ok,471,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000146176,provider
+qwen,ozon-test-0137,1,2026-12-26T00:48:03.011911+00:00,0.758618799969554,ok,464,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00027552,provider
+qwen,ozon-test-0261,1,2026-12-26T00:48:06.283148+00:00,0.7488571000285447,ok,289,0,11,qwen/qwen3.6-27b,DeepInfra,,0.00019152,provider
+qwen,ozon-test-0173,1,2026-12-26T00:48:07.765047+00:00,0.7987862997688353,ok,480,0,10,qwen/qwen3.6-27b,DeepInfra,,0.0001856,provider
+qwen,ozon-test-0116,1,2026-12-26T00:48:09.202008+00:00,0.8270852002315223,ok,436,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017152,provider
+qwen,ozon-test-0081,1,2026-12-26T00:48:12.382563+00:00,0.9016275997273624,ok,409,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00016288,provider
+qwen,ozon-test-0195,1,2026-12-26T00:48:13.885837+00:00,1.6242130999453366,ok,511,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000156416,provider
+qwen,ozon-test-0096,1,2026-12-26T00:48:16.068738+00:00,0.7724399999715388,ok,439,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00017248,provider
+qwen,ozon-test-0109,1,2026-12-26T00:48:19.147161+00:00,1.3373619997873902,ok,464,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000144384,provider
+qwen,ozon-test-0112,1,2026-12-26T00:48:21.488807+00:00,1.0184974996373057,ok,430,0,10,qwen/qwen3.6-27b,DeepInfra,,0.00013568,provider
+qwen,ozon-test-0260,1,2026-12-26T00:48:23.094867+00:00,1.4215262001380324,ok,307,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000106752,provider
+qwen,ozon-test-0277,1,2026-12-26T00:48:27.197478+00:00,1.3214478003792465,ok,289,0,11,qwen/qwen3.6-27b,DeepInfra,,0.000102144,provider
+qwen,ozon-test-0134,1,2026-12-26T00:48:29.173571+00:00,1.3500898997299373,ok,409,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000130304,provider
+qwen,ozon-test-0102,1,2026-12-26T00:48:31.023180+00:00,1.5315478001721203,ok,407,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000129792,provider
+qwen,ozon-test-0131,1,2026-12-26T00:48:35.063937+00:00,1.490106999874115,ok,394,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000126464,provider
+qwen,ozon-test-0179,1,2026-12-26T00:48:37.156620+00:00,1.394832699559629,ok,443,0,10,qwen/qwen3.6-27b,DeepInfra,,0.000139008,provider
+gemma,ozon-test-0268,1,2026-12-26T00:41:15.498872+00:00,0.5123972999863327,ok,322,0,10,google/gemma-3-12b-it,DeepInfra,,1.76e-05,provider
+gemma,ozon-test-0282,1,2026-12-26T00:41:16.810103+00:00,0.539183999877423,ok,321,0,12,google/gemma-3-12b-it,DeepInfra,,1.785e-05,provider
+gemma,ozon-test-0177,1,2026-12-26T00:41:21.144323+00:00,0.5042685000225902,ok,476,0,10,google/gemma-3-12b-it,DeepInfra,,2.53e-05,provider
+gemma,ozon-test-0285,1,2026-12-26T00:41:23.178286+00:00,0.9149766000919044,ok,286,0,10,google/gemma-3-12b-it,DeepInfra,,1.264e-05,provider
+gemma,ozon-test-0117,1,2026-12-26T00:41:24.739777+00:00,0.5602697003632784,ok,412,0,10,google/gemma-3-12b-it,DeepInfra,,2.21e-05,provider
+gemma,ozon-test-0128,1,2026-12-26T00:41:28.221606+00:00,0.5476346998475492,ok,351,0,10,google/gemma-3-12b-it,DeepInfra,,2.8575e-05,provider
+gemma,ozon-test-0083,1,2026-12-26T00:41:29.603131+00:00,1.529487400315702,ok,423,0,10,google/gemma-3-12b-it,DeepInfra,,1.812e-05,provider
+gemma,ozon-test-0106,1,2026-12-26T00:41:31.717499+00:00,0.5800414001569152,ok,530,0,10,google/gemma-3-12b-it,DeepInfra,,4.2e-05,provider
+gemma,ozon-test-0091,1,2026-12-26T00:41:35.761019+00:00,0.5459290998987854,ok,460,0,10,google/gemma-3-12b-it,DeepInfra,,2.45e-05,provider
+gemma,ozon-test-0274,1,2026-12-26T00:41:37.213511+00:00,1.0535103003494442,ok,331,0,12,google/gemma-3-12b-it,DeepInfra,,1.835e-05,provider
+gemma,ozon-test-0186,1,2026-12-26T00:41:38.908796+00:00,1.1944282003678381,ok,458,0,10,google/gemma-3-12b-it,DeepInfra,,1.952e-05,provider
+gemma,ozon-test-0138,1,2026-12-26T00:41:46.284515+00:00,0.5159235000610352,invalid_response,360,0,10,google/gemma-3-12b-it,DeepInfra,,1.95e-05,provider
+gemma,ozon-test-0138,2,2026-12-26T00:41:47.800652+00:00,0.528046099934727,invalid_response,360,0,10,google/gemma-3-12b-it,DeepInfra,,1.95e-05,provider
+gemma,ozon-test-0093,1,2026-12-26T00:41:49.243016+00:00,0.49968319991603494,ok,435,0,10,google/gemma-3-12b-it,DeepInfra,,2.325e-05,provider
+gemma,ozon-test-0259,1,2026-12-26T00:41:50.295331+00:00,0.5617901002988219,ok,337,0,10,google/gemma-3-12b-it,DeepInfra,,2.7525e-05,provider
+gemma,ozon-test-0143,1,2026-12-26T00:41:54.258007+00:00,0.5379206002689898,invalid_response,374,0,10,google/gemma-3-12b-it,DeepInfra,,3.03e-05,provider
+gemma,ozon-test-0143,2,2026-12-26T00:41:55.796148+00:00,0.5522082997485995,invalid_response,374,0,10,google/gemma-3-12b-it,DeepInfra,,2.02e-05,provider
+gemma,ozon-test-0103,1,2026-12-26T00:41:57.189974+00:00,0.5374138997867703,ok,551,0,10,google/gemma-3-12b-it,DeepInfra,,2.905e-05,provider
+gemma,ozon-test-0140,1,2026-12-26T00:41:58.337599+00:00,0.5253817997872829,invalid_response,344,0,10,google/gemma-3-12b-it,DeepInfra,,1.87e-05,provider
+gemma,ozon-test-0140,2,2026-12-26T00:41:59.863402+00:00,0.547263499815017,invalid_response,344,0,10,google/gemma-3-12b-it,DeepInfra,,1.87e-05,provider
+gemma,ozon-test-0191,1,2026-12-26T00:42:03.815146+00:00,0.5540264998562634,ok,485,0,10,google/gemma-3-12b-it,DeepInfra,,3.8625e-05,provider
+gemma,ozon-test-0258,1,2026-12-26T00:42:05.234590+00:00,0.8791835997253656,ok,315,0,12,google/gemma-3-12b-it,DeepInfra,,1.755e-05,provider
+gemma,ozon-test-0263,1,2026-12-26T00:42:06.867061+00:00,1.4978708000853658,ok,313,0,10,google/gemma-3-12b-it,DeepInfra,,1.372e-05,provider
+gemma,ozon-test-0270,1,2026-12-26T00:42:12.322025+00:00,0.5965122999623418,ok,320,0,12,google/gemma-3-12b-it,DeepInfra,,2.67e-05,provider
+gemma,ozon-test-0085,1,2026-12-26T00:42:14.307891+00:00,0.571628499776125,ok,409,0,10,google/gemma-3-12b-it,DeepInfra,,2.195e-05,provider
+gemma,ozon-test-0125,1,2026-12-26T00:42:15.431816+00:00,0.7917464999482036,ok,460,0,10,google/gemma-3-12b-it,DeepInfra,,3.675e-05,provider
+gemma,ozon-test-0149,1,2026-12-26T00:42:19.422197+00:00,1.1623121998272836,ok,476,0,10,google/gemma-3-12b-it,DeepInfra,,2.53e-05,provider
+gemma,ozon-test-0127,1,2026-12-26T00:42:21.329159+00:00,0.5266420999541879,ok,422,0,10,google/gemma-3-12b-it,DeepInfra,,3.39e-05,provider
+gemma,ozon-test-0087,1,2026-12-26T00:42:22.468734+00:00,0.556411599740386,ok,449,0,10,google/gemma-3-12b-it,DeepInfra,,3.5925e-05,provider
+gemma,ozon-test-0090,1,2026-12-26T00:42:27.406015+00:00,0.5789536000229418,ok,389,0,10,google/gemma-3-12b-it,DeepInfra,,3.1425e-05,provider
+gemma,ozon-test-0151,1,2026-12-26T00:42:31.384857+00:00,0.6015316001139581,invalid_response,500,0,10,google/gemma-3-12b-it,DeepInfra,,3.975e-05,provider
+gemma,ozon-test-0151,2,2026-12-26T00:42:32.986577+00:00,0.5286289001815021,invalid_response,500,0,10,google/gemma-3-12b-it,DeepInfra,,3.975e-05,provider
+gemma,ozon-test-0161,1,2026-12-26T00:42:34.160301+00:00,0.5737475003115833,ok,490,0,13,google/gemma-3-12b-it,DeepInfra,,3.9675e-05,provider
+gemma,ozon-test-0132,1,2026-12-26T00:42:39.408923+00:00,0.5503333997912705,ok,473,0,10,google/gemma-3-12b-it,DeepInfra,,3.7725e-05,provider
+gemma,ozon-test-0193,1,2026-12-26T00:42:41.719343+00:00,0.5722459997050464,ok,479,0,10,google/gemma-3-12b-it,DeepInfra,,2.545e-05,provider
+gemma,ozon-test-0119,1,2026-12-26T00:42:42.960096+00:00,0.5409029996953905,ok,428,0,10,google/gemma-3-12b-it,DeepInfra,,2.29e-05,provider
+gemma,ozon-test-0082,1,2026-12-26T00:42:46.434701+00:00,0.5539047997444868,ok,362,0,10,google/gemma-3-12b-it,DeepInfra,,2.94e-05,provider
+gemma,ozon-test-0271,1,2026-12-26T00:42:48.441183+00:00,0.5287840999662876,ok,330,0,10,google/gemma-3-12b-it,DeepInfra,,1.8e-05,provider
+gemma,ozon-test-0144,1,2026-12-26T00:42:49.570491+00:00,0.511797099839896,invalid_response,348,0,10,google/gemma-3-12b-it,DeepInfra,,2.835e-05,provider
+gemma,ozon-test-0144,2,2026-12-26T00:42:51.083394+00:00,0.5528660998679698,invalid_response,348,0,10,google/gemma-3-12b-it,DeepInfra,,1.89e-05,provider
+gemma,ozon-test-0094,1,2026-12-26T00:42:54.737233+00:00,0.5422113002277911,ok,648,0,10,google/gemma-3-12b-it,DeepInfra,,5.085e-05,provider
+gemma,ozon-test-0180,1,2026-12-26T00:42:56.501140+00:00,0.5247395001351833,ok,462,0,10,google/gemma-3-12b-it,DeepInfra,,2.46e-05,provider
+gemma,ozon-test-0171,1,2026-12-26T00:42:57.589296+00:00,0.5193738997913897,ok,433,0,10,google/gemma-3-12b-it,DeepInfra,,2.315e-05,provider
+gemma,ozon-test-0273,1,2026-12-26T00:43:02.499311+00:00,0.9161189999431372,ok,288,0,10,google/gemma-3-12b-it,DeepInfra,,1.272e-05,provider
+gemma,ozon-test-0141,1,2026-12-26T00:43:06.571690+00:00,0.542015100363642,invalid_response,356,0,10,google/gemma-3-12b-it,DeepInfra,,1.93e-05,provider
+gemma,ozon-test-0141,2,2026-12-26T00:43:08.114484+00:00,0.5531090996228158,invalid_response,356,0,10,google/gemma-3-12b-it,DeepInfra,,1.93e-05,provider
+gemma,ozon-test-0169,1,2026-12-26T00:43:09.282057+00:00,0.5254878997802734,ok,390,0,10,google/gemma-3-12b-it,DeepInfra,,2.1e-05,provider
+gemma,ozon-test-0155,1,2026-12-26T00:43:13.524389+00:00,0.6401237999089062,ok,449,0,10,google/gemma-3-12b-it,DeepInfra,,2.395e-05,provider
+gemma,ozon-test-0104,1,2026-12-26T00:43:15.531331+00:00,0.5672901999205351,ok,347,0,12,google/gemma-3-12b-it,DeepInfra,,2.8725e-05,provider
+gemma,ozon-test-0118,1,2026-12-26T00:43:16.805854+00:00,0.5095287999138236,ok,472,0,10,google/gemma-3-12b-it,DeepInfra,,3.765e-05,provider
+gemma,ozon-test-0084,1,2026-12-26T00:43:20.961027+00:00,0.5548161999322474,ok,455,0,10,google/gemma-3-12b-it,DeepInfra,,2.425e-05,provider
+gemma,ozon-test-0175,1,2026-12-26T00:43:22.302575+00:00,0.5106605002656579,ok,418,0,10,google/gemma-3-12b-it,DeepInfra,,2.24e-05,provider
+gemma,ozon-test-0281,1,2026-12-26T00:43:23.499487+00:00,0.5062124002724886,ok,284,0,10,google/gemma-3-12b-it,DeepInfra,,2.355e-05,provider
+gemma,ozon-test-0265,1,2026-12-26T00:43:26.763154+00:00,0.5460537001490593,ok,287,0,10,google/gemma-3-12b-it,DeepInfra,,1.585e-05,provider
+gemma,ozon-test-0172,1,2026-12-26T00:43:28.050811+00:00,0.9020907999947667,ok,481,0,10,google/gemma-3-12b-it,DeepInfra,,2.555e-05,provider
+gemma,ozon-test-0267,1,2026-12-26T00:43:29.689546+00:00,0.5727060995995998,ok,373,0,10,google/gemma-3-12b-it,DeepInfra,,3.0225e-05,provider
+gemma,ozon-test-0113,1,2026-12-26T00:43:34.583169+00:00,0.5645134001970291,ok,454,0,10,google/gemma-3-12b-it,DeepInfra,,2.42e-05,provider
+gemma,ozon-test-0135,1,2026-12-26T00:43:35.927552+00:00,0.5367034999653697,ok,423,0,10,google/gemma-3-12b-it,DeepInfra,,3.3975e-05,provider
+gemma,ozon-test-0145,1,2026-12-26T00:43:37.101906+00:00,0.5340291000902653,invalid_response,370,0,10,google/gemma-3-12b-it,DeepInfra,,3e-05,provider
+gemma,ozon-test-0145,2,2026-12-26T00:43:38.636938+00:00,0.5298484000377357,invalid_response,370,0,10,google/gemma-3-12b-it,DeepInfra,,2e-05,provider
+gemma,ozon-test-0129,1,2026-12-26T00:43:44.159703+00:00,1.3664934998378158,ok,440,0,10,google/gemma-3-12b-it,DeepInfra,,1.88e-05,provider
+gemma,ozon-test-0192,1,2026-12-26T00:43:46.346367+00:00,0.5313340001739562,ok,528,0,10,google/gemma-3-12b-it,DeepInfra,,4.185e-05,provider
+gemma,ozon-test-0115,1,2026-12-26T00:43:47.494221+00:00,1.0771152996458113,ok,412,0,10,google/gemma-3-12b-it,DeepInfra,,1.768e-05,provider
+gemma,ozon-test-0188,1,2026-12-26T00:43:52.648441+00:00,0.5286634997464716,ok,400,0,10,google/gemma-3-12b-it,DeepInfra,,2.15e-05,provider
+gemma,ozon-test-0269,1,2026-12-26T00:43:55.275132+00:00,0.7223974000662565,ok,290,0,12,google/gemma-3-12b-it,DeepInfra,,1.63e-05,provider
+gemma,ozon-test-0184,1,2026-12-26T00:43:56.606091+00:00,0.5354395001195371,ok,388,0,10,google/gemma-3-12b-it,DeepInfra,,2.09e-05,provider
+gemma,ozon-test-0182,1,2026-12-26T00:44:00.663211+00:00,0.9113309001550078,ok,527,0,10,google/gemma-3-12b-it,DeepInfra,,2.228e-05,provider
+gemma,ozon-test-0185,1,2026-12-26T00:44:02.421274+00:00,1.4896121001802385,ok,466,0,12,google/gemma-3-12b-it,DeepInfra,,2.008e-05,provider
+gemma,ozon-test-0164,1,2026-12-26T00:44:04.505191+00:00,0.5394188999198377,ok,407,0,11,google/gemma-3-12b-it,DeepInfra,,2.2e-05,provider
+gemma,ozon-test-0078,1,2026-12-26T00:44:08.254577+00:00,0.5646982002072036,ok,513,0,10,google/gemma-3-12b-it,DeepInfra,,4.0725e-05,provider
+gemma,ozon-test-0275,1,2026-12-26T00:44:09.643508+00:00,0.5192891997285187,ok,317,0,10,google/gemma-3-12b-it,DeepInfra,,1.735e-05,provider
+gemma,ozon-test-0276,1,2026-12-26T00:44:10.824572+00:00,0.529614900238812,ok,317,0,10,google/gemma-3-12b-it,DeepInfra,,2.6025e-05,provider
+gemma,ozon-test-0120,1,2026-12-26T00:44:16.703886+00:00,0.5100496001541615,ok,436,0,10,google/gemma-3-12b-it,DeepInfra,,3.495e-05,provider
+gemma,ozon-test-0114,1,2026-12-26T00:44:18.787360+00:00,0.5687398998998106,ok,443,0,10,google/gemma-3-12b-it,DeepInfra,,2.365e-05,provider
+gemma,ozon-test-0257,1,2026-12-26T00:44:19.939968+00:00,0.5026609003543854,ok,287,0,10,google/gemma-3-12b-it,DeepInfra,,1.585e-05,provider
+gemma,ozon-test-0157,1,2026-12-26T00:44:25.007966+00:00,0.6429209001362324,invalid_response,425,0,10,google/gemma-3-12b-it,DeepInfra,,1.82e-05,provider
+gemma,ozon-test-0157,2,2026-12-26T00:44:26.651113+00:00,0.5477841999381781,invalid_response,425,0,10,google/gemma-3-12b-it,DeepInfra,,2.275e-05,provider
+gemma,ozon-test-0097,1,2026-12-26T00:44:28.026554+00:00,0.5610901997424662,ok,952,0,10,google/gemma-3-12b-it,DeepInfra,,4.91e-05,provider
+gemma,ozon-test-0079,1,2026-12-26T00:44:29.186858+00:00,0.5394083997234702,ok,480,0,10,google/gemma-3-12b-it,DeepInfra,,2.55e-05,provider
+gemma,ozon-test-0136,1,2026-12-26T00:44:34.342395+00:00,0.5238406001590192,invalid_response,484,0,10,google/gemma-3-12b-it,DeepInfra,,2.57e-05,provider
+gemma,ozon-test-0136,2,2026-12-26T00:44:35.866279+00:00,0.6032310998998582,invalid_response,484,0,10,google/gemma-3-12b-it,DeepInfra,,2.57e-05,provider
+gemma,ozon-test-0278,1,2026-12-26T00:44:37.316694+00:00,0.5350954001769423,ok,330,0,12,google/gemma-3-12b-it,DeepInfra,,1.83e-05,provider
+gemma,ozon-test-0092,1,2026-12-26T00:44:38.512755+00:00,0.9103462002240121,ok,441,0,12,google/gemma-3-12b-it,DeepInfra,,3.5775e-05,provider
+gemma,ozon-test-0142,1,2026-12-26T00:44:45.673164+00:00,0.5296529000625014,invalid_response,438,0,10,google/gemma-3-12b-it,DeepInfra,,2.34e-05,provider
+gemma,ozon-test-0142,2,2026-12-26T00:44:47.203609+00:00,0.5717422999441624,invalid_response,438,0,10,google/gemma-3-12b-it,DeepInfra,,2.34e-05,provider
+gemma,ozon-test-0108,1,2026-12-26T00:44:48.644849+00:00,0.6045601000078022,ok,729,0,10,google/gemma-3-12b-it,DeepInfra,,3.795e-05,provider
+gemma,ozon-test-0280,1,2026-12-26T00:44:49.898969+00:00,0.5555392000824213,ok,349,0,10,google/gemma-3-12b-it,DeepInfra,,1.895e-05,provider
+gemma,ozon-test-0156,1,2026-12-26T00:44:55.888299+00:00,0.5651813000440598,invalid_response,437,0,10,google/gemma-3-12b-it,DeepInfra,,2.335e-05,provider
+gemma,ozon-test-0156,2,2026-12-26T00:44:57.454232+00:00,0.6129263998009264,invalid_response,437,0,10,google/gemma-3-12b-it,DeepInfra,,2.335e-05,provider
+gemma,ozon-test-0189,1,2026-12-26T00:44:58.979933+00:00,0.539342500269413,ok,469,0,10,google/gemma-3-12b-it,DeepInfra,,2.495e-05,provider
+gemma,ozon-test-0154,1,2026-12-26T00:45:00.134731+00:00,0.61103880032897,invalid_response,450,0,10,google/gemma-3-12b-it,DeepInfra,,3.6e-05,provider
+gemma,ozon-test-0154,2,2026-12-26T00:45:01.745994+00:00,0.5200390997342765,invalid_response,450,0,10,google/gemma-3-12b-it,DeepInfra,,2.4e-05,provider
+gemma,ozon-test-0123,1,2026-12-26T00:45:07.424615+00:00,0.5832112999632955,ok,572,0,10,google/gemma-3-12b-it,DeepInfra,,3.01e-05,provider
+gemma,ozon-test-0264,1,2026-12-26T00:45:08.931879+00:00,0.5765591999515891,ok,288,0,10,google/gemma-3-12b-it,DeepInfra,,1.59e-05,provider
+gemma,ozon-test-0122,1,2026-12-26T00:45:10.161474+00:00,0.5519363996572793,ok,494,0,10,google/gemma-3-12b-it,DeepInfra,,3.93e-05,provider
+gemma,ozon-test-0283,1,2026-12-26T00:45:13.753750+00:00,0.5168229998089373,ok,366,0,10,google/gemma-3-12b-it,DeepInfra,,1.98e-05,provider
+gemma,ozon-test-0266,1,2026-12-26T00:45:15.898523+00:00,0.5224983999505639,ok,323,0,12,google/gemma-3-12b-it,DeepInfra,,1.795e-05,provider
+gemma,ozon-test-0152,1,2026-12-26T00:45:17.034212+00:00,0.5482304999604821,invalid_response,434,0,10,google/gemma-3-12b-it,DeepInfra,,3.48e-05,provider
+gemma,ozon-test-0152,2,2026-12-26T00:45:18.582890+00:00,0.525985499843955,invalid_response,434,0,10,google/gemma-3-12b-it,DeepInfra,,2.32e-05,provider
+gemma,ozon-test-0077,1,2026-12-26T00:45:22.979410+00:00,0.6006833999417722,ok,450,0,12,google/gemma-3-12b-it,DeepInfra,,2.43e-05,provider
+gemma,ozon-test-0126,1,2026-12-26T00:45:24.534348+00:00,0.7786474996246397,ok,429,0,10,google/gemma-3-12b-it,DeepInfra,,2.295e-05,provider
+gemma,ozon-test-0088,1,2026-12-26T00:45:26.022961+00:00,0.5269002998247743,ok,493,0,10,google/gemma-3-12b-it,DeepInfra,,2.615e-05,provider
+gemma,ozon-test-0150,1,2026-12-26T00:45:31.954221+00:00,0.5757204000838101,invalid_response,386,0,10,google/gemma-3-12b-it,DeepInfra,,2.08e-05,provider
+gemma,ozon-test-0150,2,2026-12-26T00:45:33.530119+00:00,0.5310561000369489,invalid_response,386,0,10,google/gemma-3-12b-it,DeepInfra,,2.08e-05,provider
+gemma,ozon-test-0279,1,2026-12-26T00:45:34.807214+00:00,0.541451099794358,ok,344,0,10,google/gemma-3-12b-it,DeepInfra,,1.87e-05,provider
+gemma,ozon-test-0105,1,2026-12-26T00:45:35.965351+00:00,0.5461649000644684,ok,400,0,10,google/gemma-3-12b-it,DeepInfra,,2.15e-05,provider
+gemma,ozon-test-0095,1,2026-12-26T00:45:39.952626+00:00,0.5609917999245226,ok,366,0,12,google/gemma-3-12b-it,DeepInfra,,2.01e-05,provider
+gemma,ozon-test-0107,1,2026-12-26T00:45:41.990883+00:00,0.5080214999616146,ok,599,0,10,google/gemma-3-12b-it,DeepInfra,,3.145e-05,provider
+gemma,ozon-test-0168,1,2026-12-26T00:45:43.173171+00:00,0.5470952000468969,ok,576,0,12,google/gemma-3-12b-it,DeepInfra,,4.59e-05,provider
+gemma,ozon-test-0130,1,2026-12-26T00:45:46.971017+00:00,0.5504378997720778,ok,479,0,10,google/gemma-3-12b-it,DeepInfra,,2.545e-05,provider
+gemma,ozon-test-0098,1,2026-12-26T00:45:48.325769+00:00,0.5394176002591848,ok,388,0,10,google/gemma-3-12b-it,DeepInfra,,3.135e-05,provider
+gemma,ozon-test-0166,1,2026-12-26T00:45:49.607403+00:00,0.5145334000699222,ok,443,0,12,google/gemma-3-12b-it,DeepInfra,,2.395e-05,provider
+gemma,ozon-test-0181,1,2026-12-26T00:45:53.043811+00:00,0.5735957999713719,ok,379,0,10,google/gemma-3-12b-it,DeepInfra,,2.045e-05,provider
+gemma,ozon-test-0284,1,2026-12-26T00:45:54.411592+00:00,0.532725099939853,ok,367,0,10,google/gemma-3-12b-it,DeepInfra,,2.9775e-05,provider
+gemma,ozon-test-0099,1,2026-12-26T00:45:55.573277+00:00,1.351958000101149,ok,383,0,10,google/gemma-3-12b-it,DeepInfra,,1.652e-05,provider
+gemma,ozon-test-0148,1,2026-12-26T00:46:03.059507+00:00,0.5396556998603046,invalid_response,438,0,10,google/gemma-3-12b-it,DeepInfra,,3.51e-05,provider
+gemma,ozon-test-0148,2,2026-12-26T00:46:04.600103+00:00,0.5361930998042226,invalid_response,438,0,10,google/gemma-3-12b-it,DeepInfra,,2.34e-05,provider
+gemma,ozon-test-0159,1,2026-12-26T00:46:07.927355+00:00,0.5370781002566218,invalid_response,540,0,10,google/gemma-3-12b-it,DeepInfra,,2.85e-05,provider
+gemma,ozon-test-0159,2,2026-12-26T00:46:09.464629+00:00,0.525529199745506,invalid_response,540,0,10,google/gemma-3-12b-it,DeepInfra,,4.275e-05,provider
+gemma,ozon-test-0133,1,2026-12-26T00:46:12.277781+00:00,0.5537888999097049,ok,415,0,10,google/gemma-3-12b-it,DeepInfra,,2.225e-05,provider
+gemma,ozon-test-0183,1,2026-12-26T00:46:16.178451+00:00,0.5388949997723103,ok,460,0,10,google/gemma-3-12b-it,DeepInfra,,2.45e-05,provider
+gemma,ozon-test-0194,1,2026-12-26T00:46:17.653018+00:00,0.589020200073719,ok,505,0,10,google/gemma-3-12b-it,DeepInfra,,4.0125e-05,provider
+gemma,ozon-test-0162,1,2026-12-26T00:46:18.906476+00:00,0.5437330999411643,invalid_response,582,0,10,google/gemma-3-12b-it,DeepInfra,,4.59e-05,provider
+gemma,ozon-test-0162,2,2026-12-26T00:46:20.450855+00:00,0.5449311998672783,invalid_response,582,0,10,google/gemma-3-12b-it,DeepInfra,,4.59e-05,provider
+gemma,ozon-test-0256,1,2026-12-26T00:46:27.115102+00:00,0.5448439000174403,ok,296,0,10,google/gemma-3-12b-it,DeepInfra,,1.63e-05,provider
+gemma,ozon-test-0158,1,2026-12-26T00:46:28.520140+00:00,0.5629958999343216,ok,400,0,10,google/gemma-3-12b-it,DeepInfra,,2.15e-05,provider
+gemma,ozon-test-0178,1,2026-12-26T00:46:29.705615+00:00,0.48334020003676414,ok,365,0,10,google/gemma-3-12b-it,DeepInfra,,2.9625e-05,provider
+gemma,ozon-test-0147,1,2026-12-26T00:46:37.149424+00:00,0.5691005997359753,invalid_response,424,0,10,google/gemma-3-12b-it,DeepInfra,,3.405e-05,provider
+gemma,ozon-test-0147,2,2026-12-26T00:46:38.718884+00:00,0.6296439003199339,invalid_response,424,0,10,google/gemma-3-12b-it,DeepInfra,,3.405e-05,provider
+gemma,ozon-test-0076,1,2026-12-26T00:46:40.483844+00:00,0.5559247001074255,ok,492,0,10,google/gemma-3-12b-it,DeepInfra,,3.915e-05,provider
+gemma,ozon-test-0163,1,2026-12-26T00:46:41.852323+00:00,0.5378085002303123,invalid_response,428,0,10,google/gemma-3-12b-it,DeepInfra,,2.29e-05,provider
+gemma,ozon-test-0163,2,2026-12-26T00:46:43.390542+00:00,0.5502145001664758,invalid_response,428,0,10,google/gemma-3-12b-it,DeepInfra,,2.29e-05,provider
+gemma,ozon-test-0160,1,2026-12-26T00:46:53.198239+00:00,0.5825481996871531,invalid_response,583,0,10,google/gemma-3-12b-it,DeepInfra,,3.065e-05,provider
+gemma,ozon-test-0160,2,2026-12-26T00:46:54.781529+00:00,0.9059088001959026,invalid_response,583,0,10,google/gemma-3-12b-it,DeepInfra,,3.065e-05,provider
+gemma,ozon-test-0146,1,2026-12-26T00:46:57.209849+00:00,0.5239963997155428,invalid_response,405,0,10,google/gemma-3-12b-it,DeepInfra,,3.2625e-05,provider
+gemma,ozon-test-0146,2,2026-12-26T00:46:58.735085+00:00,0.5464978995732963,invalid_response,405,0,10,google/gemma-3-12b-it,DeepInfra,,2.175e-05,provider
+gemma,ozon-test-0153,1,2026-12-26T00:46:59.969348+00:00,0.5910542998462915,invalid_response,527,0,10,google/gemma-3-12b-it,DeepInfra,,2.785e-05,provider
+gemma,ozon-test-0153,2,2026-12-26T00:47:01.561230+00:00,0.5264503001235425,invalid_response,527,0,10,google/gemma-3-12b-it,DeepInfra,,2.785e-05,provider
+gemma,ozon-test-0174,1,2026-12-26T00:47:09.009339+00:00,0.5980612998828292,ok,389,0,10,google/gemma-3-12b-it,DeepInfra,,2.095e-05,provider
+gemma,ozon-test-0121,1,2026-12-26T00:47:10.420699+00:00,0.5191330998204648,ok,395,0,10,google/gemma-3-12b-it,DeepInfra,,3.1875e-05,provider
+gemma,ozon-test-0167,1,2026-12-26T00:47:11.678048+00:00,1.568150700069964,ok,524,0,12,google/gemma-3-12b-it,DeepInfra,,2.24e-05,provider
+gemma,ozon-test-0187,1,2026-12-26T00:47:17.306091+00:00,0.9001464997418225,ok,483,0,10,google/gemma-3-12b-it,DeepInfra,,2.052e-05,provider
+gemma,ozon-test-0176,1,2026-12-26T00:47:18.948363+00:00,0.8189973998814821,ok,438,0,10,google/gemma-3-12b-it,DeepInfra,,2.34e-05,provider
+gemma,ozon-test-0139,1,2026-12-26T00:47:20.431591+00:00,0.9882251000963151,invalid_response,560,0,11,google/gemma-3-12b-it,DeepInfra,,2.965e-05,provider
+gemma,ozon-test-0139,2,2026-12-26T00:47:22.420473+00:00,0.5362018998712301,invalid_response,560,0,11,google/gemma-3-12b-it,DeepInfra,,2.965e-05,provider
+gemma,ozon-test-0101,1,2026-12-26T00:47:29.321461+00:00,0.5442109000869095,ok,399,0,10,google/gemma-3-12b-it,DeepInfra,,2.145e-05,provider
+gemma,ozon-test-0086,1,2026-12-26T00:47:31.324881+00:00,0.5846452000550926,ok,480,0,10,google/gemma-3-12b-it,DeepInfra,,2.55e-05,provider
+gemma,ozon-test-0272,1,2026-12-26T00:47:32.527985+00:00,0.5369416000321507,ok,314,0,10,google/gemma-3-12b-it,DeepInfra,,1.72e-05,provider
+gemma,ozon-test-0080,1,2026-12-26T00:47:36.232152+00:00,0.5519208996556699,ok,426,0,10,google/gemma-3-12b-it,DeepInfra,,2.28e-05,provider
+gemma,ozon-test-0111,1,2026-12-26T00:47:38.363603+00:00,0.5485852998681366,ok,454,0,10,google/gemma-3-12b-it,DeepInfra,,2.42e-05,provider
+gemma,ozon-test-0124,1,2026-12-26T00:47:39.524414+00:00,0.5346423997543752,ok,391,0,10,google/gemma-3-12b-it,DeepInfra,,2.105e-05,provider
+gemma,ozon-test-0262,1,2026-12-26T00:47:43.833575+00:00,0.538015800062567,ok,322,0,12,google/gemma-3-12b-it,DeepInfra,,1.79e-05,provider
+gemma,ozon-test-0110,1,2026-12-26T00:47:45.382136+00:00,2.0861569000408053,ok,478,0,10,google/gemma-3-12b-it,DeepInfra,,2.54e-05,provider
+gemma,ozon-test-0100,1,2026-12-26T00:47:48.141987+00:00,0.539743599947542,ok,657,0,10,google/gemma-3-12b-it,DeepInfra,,5.1525e-05,provider
+gemma,ozon-test-0089,1,2026-12-26T00:47:51.969193+00:00,0.5196275999769568,ok,407,0,10,google/gemma-3-12b-it,DeepInfra,,2.185e-05,provider
+gemma,ozon-test-0165,1,2026-12-26T00:47:55.066258+00:00,1.2659996999427676,invalid_response,507,0,10,google/gemma-3-12b-it,DeepInfra,,2.148e-05,provider
+gemma,ozon-test-0165,2,2026-12-26T00:47:57.332554+00:00,0.6250117998570204,invalid_response,507,0,10,google/gemma-3-12b-it,DeepInfra,,4.0275e-05,provider
+gemma,ozon-test-0190,1,2026-12-26T00:47:58.556428+00:00,0.5443656002171338,ok,374,0,10,google/gemma-3-12b-it,DeepInfra,,3.03e-05,provider
+gemma,ozon-test-0170,1,2026-12-26T00:48:02.438428+00:00,0.5727818999439478,ok,466,0,10,google/gemma-3-12b-it,DeepInfra,,2.48e-05,provider
+gemma,ozon-test-0137,1,2026-12-26T00:48:03.771159+00:00,0.5427195001393557,ok,461,0,11,google/gemma-3-12b-it,DeepInfra,,2.47e-05,provider
+gemma,ozon-test-0261,1,2026-12-26T00:48:05.128997+00:00,0.5547495996579528,ok,288,0,10,google/gemma-3-12b-it,DeepInfra,,1.59e-05,provider
+gemma,ozon-test-0173,1,2026-12-26T00:48:08.564440+00:00,0.6369266002438962,ok,480,0,10,google/gemma-3-12b-it,DeepInfra,,2.55e-05,provider
+gemma,ozon-test-0116,1,2026-12-26T00:48:10.029742+00:00,0.522720200009644,ok,432,0,10,google/gemma-3-12b-it,DeepInfra,,2.31e-05,provider
+gemma,ozon-test-0081,1,2026-12-26T00:48:11.157654+00:00,0.5493805999867618,ok,411,0,10,google/gemma-3-12b-it,DeepInfra,,3.3075e-05,provider
+gemma,ozon-test-0195,1,2026-12-26T00:48:15.510660+00:00,0.5575269996188581,ok,512,0,10,google/gemma-3-12b-it,DeepInfra,,4.065e-05,provider
+gemma,ozon-test-0096,1,2026-12-26T00:48:16.841735+00:00,0.5677169999107718,ok,439,0,10,google/gemma-3-12b-it,DeepInfra,,3.5175e-05,provider
+gemma,ozon-test-0109,1,2026-12-26T00:48:18.038910+00:00,0.5576936001889408,ok,460,0,10,google/gemma-3-12b-it,DeepInfra,,2.45e-05,provider
+gemma,ozon-test-0112,1,2026-12-26T00:48:22.507918+00:00,0.5863665002398193,ok,425,0,10,google/gemma-3-12b-it,DeepInfra,,3.4125e-05,provider
+gemma,ozon-test-0260,1,2026-12-26T00:48:24.517008+00:00,0.5618906999006867,ok,306,0,10,google/gemma-3-12b-it,DeepInfra,,1.68e-05,provider
+gemma,ozon-test-0277,1,2026-12-26T00:48:25.676448+00:00,0.5366393998265266,ok,286,0,12,google/gemma-3-12b-it,DeepInfra,,2.415e-05,provider
+gemma,ozon-test-0134,1,2026-12-26T00:48:30.524183+00:00,0.4986628000624478,ok,406,0,10,google/gemma-3-12b-it,DeepInfra,,2.18e-05,provider
+gemma,ozon-test-0102,1,2026-12-26T00:48:32.555449+00:00,0.5880124000832438,ok,405,0,10,google/gemma-3-12b-it,DeepInfra,,2.175e-05,provider
+gemma,ozon-test-0131,1,2026-12-26T00:48:33.883010+00:00,0.5553522002883255,ok,394,0,10,google/gemma-3-12b-it,DeepInfra,,2.12e-05,provider
+gemma,ozon-test-0179,1,2026-12-26T00:48:38.552047+00:00,0.9110673000104725,ok,442,0,12,google/gemma-3-12b-it,DeepInfra,,1.912e-05,provider
+deepseek,ozon-test-0268,1,2026-12-26T00:41:16.011824+00:00,0.7978199003264308,ok,313,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.294999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0282,1,2026-12-26T00:41:17.349841+00:00,0.5508828000165522,ok,311,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.265e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0177,1,2026-12-26T00:41:19.167091+00:00,0.5615044999867678,ok,474,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.65e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0285,1,2026-12-26T00:41:24.093635+00:00,0.6457690000534058,ok,277,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.755e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0117,1,2026-12-26T00:41:25.300679+00:00,0.6455480000004172,ok,413,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.735e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0128,1,2026-12-26T00:41:26.716630+00:00,0.6033298000693321,ok,338,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.6099999999999995e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0083,1,2026-12-26T00:41:31.133040+00:00,0.5838004997931421,ok,408,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.659999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0106,1,2026-12-26T00:41:32.298479+00:00,0.6196476998738945,ok,547,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.745e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0091,1,2026-12-26T00:41:34.267382+00:00,0.6371650001965463,ok,469,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.575e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0274,1,2026-12-26T00:41:38.267583+00:00,0.6403938001021743,ok,320,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.4e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0186,1,2026-12-26T00:41:40.103690+00:00,0.6268891002982855,ok,449,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.275e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0138,1,2026-12-26T00:41:41.670760+00:00,0.5465556001290679,ok,348,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.76e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0093,1,2026-12-26T00:41:49.743385+00:00,0.5512999999336898,ok,439,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.125e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0259,1,2026-12-26T00:41:50.857851+00:00,0.7882461999543011,ok,337,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.655e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0143,1,2026-12-26T00:41:52.488398+00:00,0.668898900039494,ok,364,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.1184e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0103,1,2026-12-26T00:41:57.728009+00:00,0.6091338000260293,ok,567,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,9.045e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0140,1,2026-12-26T00:42:00.411312+00:00,0.6218022997491062,ok,329,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.475e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0191,1,2026-12-26T00:42:02.360440+00:00,0.575439800042659,ok,484,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.8e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0258,1,2026-12-26T00:42:06.114226+00:00,0.7522721998393536,ok,305,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.175e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0263,1,2026-12-26T00:42:08.365213+00:00,0.7836330002173781,ok,303,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.145e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0270,1,2026-12-26T00:42:10.307796+00:00,0.6116216001100838,ok,308,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.2199999999999995e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0085,1,2026-12-26T00:42:14.880123+00:00,0.5510801998898387,ok,402,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.6884e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0125,1,2026-12-26T00:42:16.224127+00:00,0.730695600155741,ok,467,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.545e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0149,1,2026-12-26T00:42:17.806619+00:00,0.6571139004081488,ok,472,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.620000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0127,1,2026-12-26T00:42:21.856260+00:00,0.611867600120604,ok,419,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.825e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0087,1,2026-12-26T00:42:23.025906+00:00,0.6350380000658333,ok,449,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.275e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0090,1,2026-12-26T00:42:25.360524+00:00,0.6295706001110375,ok,387,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.345e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0151,1,2026-12-26T00:42:33.515825+00:00,0.6437454996630549,ok,497,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.995e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0161,1,2026-12-26T00:42:34.734777+00:00,0.6419447003863752,ok,492,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.92e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0132,1,2026-12-26T00:42:37.414028+00:00,0.6592680998146534,ok,485,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.815e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0193,1,2026-12-26T00:42:42.292354+00:00,0.667153500020504,ok,475,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.665e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0119,1,2026-12-26T00:42:43.501477+00:00,0.6109850998036563,ok,425,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.915e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0082,1,2026-12-26T00:42:44.912127+00:00,0.657668299973011,ok,352,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.82e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0271,1,2026-12-26T00:42:48.970800+00:00,0.5990182999521494,ok,331,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.565e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0144,1,2026-12-26T00:42:51.636842+00:00,0.6109092002734542,ok,337,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.595e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0094,1,2026-12-26T00:42:53.032814+00:00,0.6212825002148747,ok,677,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,0.00010695,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0180,1,2026-12-26T00:42:57.026432+00:00,0.562277500052005,ok,463,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.485e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0171,1,2026-12-26T00:42:58.109315+00:00,0.6711518000811338,ok,422,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.9884e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0273,1,2026-12-26T00:43:00.493376+00:00,0.5635368996299803,ok,279,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.7850000000000004e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0141,1,2026-12-26T00:43:08.668166+00:00,0.6131313000805676,ok,344,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.7e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0169,1,2026-12-26T00:43:09.808213+00:00,0.5607563001103699,ok,373,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.135e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0155,1,2026-12-26T00:43:11.515427+00:00,0.6428042002953589,ok,457,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.395000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0104,1,2026-12-26T00:43:16.099443+00:00,0.7057835003361106,ok,337,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.595e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0118,1,2026-12-26T00:43:17.315979+00:00,0.560702399816364,ok,472,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.620000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0084,1,2026-12-26T00:43:19.561280+00:00,0.6062151999212801,ok,460,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.44e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0175,1,2026-12-26T00:43:22.813816+00:00,0.6853936002589762,ok,414,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.75e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0281,1,2026-12-26T00:43:24.006272+00:00,0.5874279998242855,ok,275,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.725e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0265,1,2026-12-26T00:43:25.390535+00:00,0.5843044999055564,ok,276,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.74e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0172,1,2026-12-26T00:43:28.953602+00:00,0.7353383996523917,ok,483,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.785000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0267,1,2026-12-26T00:43:30.262698+00:00,0.6209438000805676,ok,361,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.015e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0113,1,2026-12-26T00:43:32.578881+00:00,0.5997353000566363,ok,459,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.425e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0135,1,2026-12-26T00:43:36.464847+00:00,0.636398599948734,ok,418,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.809999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0145,1,2026-12-26T00:43:39.167554+00:00,0.7413574000820518,ok,363,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.984999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0129,1,2026-12-26T00:43:42.605988+00:00,0.6789642004296184,ok,444,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.2e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0192,1,2026-12-26T00:43:46.878355+00:00,0.6152668003924191,ok,539,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.625e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0115,1,2026-12-26T00:43:48.571936+00:00,0.7440575999207795,ok,409,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.675e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0188,1,2026-12-26T00:43:50.649721+00:00,0.6301812999881804,ok,387,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.345e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0269,1,2026-12-26T00:43:55.998113+00:00,0.6073680999688804,ok,280,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.8e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0184,1,2026-12-26T00:43:57.142101+00:00,0.6686619999818504,ok,376,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.18e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0182,1,2026-12-26T00:43:58.722344+00:00,0.7351945000700653,ok,528,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.460000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0185,1,2026-12-26T00:44:03.911475+00:00,0.5928561999462545,ok,451,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.305e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0164,1,2026-12-26T00:44:05.045247+00:00,0.6034717001020908,ok,400,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.54e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0078,1,2026-12-26T00:44:06.466414+00:00,0.8777699996717274,ok,518,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.310000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0275,1,2026-12-26T00:44:10.163355+00:00,0.6603427999652922,ok,310,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.25e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0276,1,2026-12-26T00:44:11.354820+00:00,0.5656616999767721,invalid_response,305,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.1149999999999996e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0276,2,2026-12-26T00:44:12.920729+00:00,0.5896008000709116,ok,305,128,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,3.2934e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0120,1,2026-12-26T00:44:14.356204+00:00,0.6655846000649035,ok,438,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.110000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0114,1,2026-12-26T00:44:19.356342+00:00,0.5828292001970112,ok,445,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.215e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0257,1,2026-12-26T00:44:20.443211+00:00,0.5615674001164734,ok,277,128,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,2.8734e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0157,1,2026-12-26T00:44:21.785087+00:00,0.6328278002329171,ok,430,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.99e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0097,1,2026-12-26T00:44:28.588448+00:00,0.5978910000994802,ok,1044,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,0.000162,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0079,1,2026-12-26T00:44:29.726931+00:00,0.5708715999498963,ok,500,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.04e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0136,1,2026-12-26T00:44:31.087485+00:00,0.6372269000858068,ok,485,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.815e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0278,1,2026-12-26T00:44:37.852335+00:00,0.6598339998163283,ok,312,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.2799999999999996e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0092,1,2026-12-26T00:44:39.423695+00:00,0.7296770997345448,ok,448,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.26e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0142,1,2026-12-26T00:44:41.795171+00:00,0.6630891999229789,ok,442,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.170000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0108,1,2026-12-26T00:44:49.250165+00:00,0.6481913002207875,ok,788,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,0.0001236,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0280,1,2026-12-26T00:44:50.455126+00:00,0.5691490997560322,ok,347,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.8049999999999995e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0156,1,2026-12-26T00:44:51.924479+00:00,0.6023192997090518,ok,436,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.08e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0189,1,2026-12-26T00:44:59.519637+00:00,0.6147651998326182,ok,471,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.604999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0154,1,2026-12-26T00:45:02.266415+00:00,0.6095561999827623,ok,459,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.425e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0123,1,2026-12-26T00:45:05.689576+00:00,0.6608583000488579,ok,582,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,9.27e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0264,1,2026-12-26T00:45:09.509004+00:00,0.651815399993211,ok,279,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.7850000000000004e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0122,1,2026-12-26T00:45:10.714016+00:00,0.7564274999313056,ok,505,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.115000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0283,1,2026-12-26T00:45:12.320605+00:00,0.6456289999186993,ok,360,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0266,1,2026-12-26T00:45:16.421642+00:00,0.6118717002682388,ok,312,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.2799999999999996e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0152,1,2026-12-26T00:45:19.109488+00:00,0.6660964000038803,ok,434,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.05e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0077,1,2026-12-26T00:45:20.988323+00:00,0.6569567997939885,ok,454,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.35e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0126,1,2026-12-26T00:45:25.313607+00:00,0.708731499966234,ok,432,256,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,3.2568e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0088,1,2026-12-26T00:45:26.550507+00:00,0.6467468999326229,ok,500,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.1584e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0150,1,2026-12-26T00:45:28.057880+00:00,0.6317384000867605,ok,383,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.285e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0279,1,2026-12-26T00:45:35.349283+00:00,0.615444699767977,ok,336,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.6399999999999995e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0105,1,2026-12-26T00:45:36.512156+00:00,0.6424219002947211,ok,402,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.57e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0095,1,2026-12-26T00:45:38.046399+00:00,0.6144965998828411,ok,360,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.94e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0107,1,2026-12-26T00:45:42.499535+00:00,0.6729606003500521,ok,633,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,0.00010035000000000001,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0168,1,2026-12-26T00:45:43.720935+00:00,0.6889180997386575,ok,589,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,9.375e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0130,1,2026-12-26T00:45:45.192758+00:00,0.7777001997455955,ok,488,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.860000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0098,1,2026-12-26T00:45:48.865731+00:00,0.7412404003553092,ok,380,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.3583999999999995e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0166,1,2026-12-26T00:45:50.122571+00:00,0.787678400054574,ok,435,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.065000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0181,1,2026-12-26T00:45:51.694596+00:00,0.5809380998834968,ok,359,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.925e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0284,1,2026-12-26T00:45:54.944985+00:00,0.627713399939239,ok,359,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.9850000000000005e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0099,1,2026-12-26T00:45:56.925832+00:00,0.6450137998908758,ok,379,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.3434e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0148,1,2026-12-26T00:45:58.353838+00:00,0.6303501999936998,ok,439,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.125e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0159,1,2026-12-26T00:46:09.990756+00:00,0.6856192001141608,invalid_response,548,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.760000000000002e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0159,2,2026-12-26T00:46:11.676419+00:00,0.6006041001528502,ok,548,384,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,3.1151999999999996e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0133,1,2026-12-26T00:46:12.832088+00:00,0.6407500999048352,ok,410,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.8083999999999996e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0183,1,2026-12-26T00:46:14.322298+00:00,0.5421972000040114,ok,458,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.410000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0194,1,2026-12-26T00:46:18.242794+00:00,0.663034999743104,ok,510,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.190000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0162,1,2026-12-26T00:46:20.996426+00:00,0.7298549995757639,ok,636,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,0.0001008,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0256,1,2026-12-26T00:46:25.117579+00:00,0.5705407001078129,ok,283,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.845e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0158,1,2026-12-26T00:46:29.083803+00:00,0.6212524003349245,ok,391,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.5233999999999994e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0178,1,2026-12-26T00:46:30.189529+00:00,0.6075995997525752,ok,344,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.7e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0147,1,2026-12-26T00:46:31.610455+00:00,0.698753499891609,invalid_response,417,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.795e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0147,2,2026-12-26T00:46:33.309435+00:00,0.5719022997654974,invalid_response,417,256,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,3.0317999999999997e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0076,1,2026-12-26T00:46:41.040388+00:00,0.8112007998861372,ok,504,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.1e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0163,1,2026-12-26T00:46:43.941511+00:00,0.6636977000162005,invalid_response,426,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.929999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0163,2,2026-12-26T00:46:45.605514+00:00,0.6039446000941098,invalid_response,426,256,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,3.1668e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0160,1,2026-12-26T00:46:49.208910+00:00,0.6986318998970091,ok,599,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,9.525e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0146,1,2026-12-26T00:46:59.282203+00:00,0.6865369998849928,ok,401,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.555e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0153,1,2026-12-26T00:47:02.088598+00:00,0.6350644999183714,ok,533,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.535000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0174,1,2026-12-26T00:47:07.263707+00:00,0.8950076997280121,ok,377,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.195e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0121,1,2026-12-26T00:47:10.940467+00:00,0.7370148003101349,ok,384,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.299999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0167,1,2026-12-26T00:47:13.246835+00:00,0.6608141995966434,ok,515,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.265e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0187,1,2026-12-26T00:47:15.325186+00:00,0.6007692003622651,ok,496,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.98e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0176,1,2026-12-26T00:47:19.768013+00:00,0.6628900999203324,ok,433,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.035e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0139,1,2026-12-26T00:47:22.957444+00:00,0.664233900140971,ok,569,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,9.075e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0101,1,2026-12-26T00:47:27.320505+00:00,0.5874403002671897,ok,403,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.584999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0086,1,2026-12-26T00:47:31.910137+00:00,0.617227999959141,ok,477,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.695e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0272,1,2026-12-26T00:47:33.065450+00:00,0.9612734001129866,ok,295,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.025e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0080,1,2026-12-26T00:47:34.790089+00:00,0.6280044997110963,ok,423,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.0033999999999996e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0111,1,2026-12-26T00:47:38.912834+00:00,0.6108899000100791,ok,459,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.425e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0124,1,2026-12-26T00:47:40.059621+00:00,0.6718517001718283,ok,377,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.195e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0262,1,2026-12-26T00:47:42.367892+00:00,0.6859885002486408,ok,311,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.265e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0110,1,2026-12-26T00:47:47.468896+00:00,0.6724291001446545,ok,490,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.890000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0100,1,2026-12-26T00:47:48.682462+00:00,0.6457461002282798,ok,692,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,0.0001092,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0089,1,2026-12-26T00:47:50.381294+00:00,0.8485498996451497,ok,400,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.54e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0165,1,2026-12-26T00:47:57.958194+00:00,0.5974885998293757,ok,506,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.13e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0190,1,2026-12-26T00:47:59.101396+00:00,0.6448448002338409,ok,359,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.925e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0170,1,2026-12-26T00:48:00.506870+00:00,0.7463662996888161,ok,468,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.560000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0137,1,2026-12-26T00:48:04.314813+00:00,0.8135702996514738,ok,460,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.44e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0261,1,2026-12-26T00:48:05.684302+00:00,0.5982224000617862,ok,277,128,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,2.8734e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0173,1,2026-12-26T00:48:07.032776+00:00,0.7316829999908805,ok,480,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.740000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0116,1,2026-12-26T00:48:10.553152+00:00,0.6038968004286289,ok,428,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.960000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0081,1,2026-12-26T00:48:11.707753+00:00,0.674099899828434,ok,405,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.615000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0195,1,2026-12-26T00:48:13.284571+00:00,0.6003495999611914,ok,513,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,8.235000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0096,1,2026-12-26T00:48:17.410034+00:00,0.6282313000410795,ok,436,128,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,5.1983999999999996e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0109,1,2026-12-26T00:48:18.597201+00:00,0.5493249003775418,ok,469,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.575e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0112,1,2026-12-26T00:48:20.485199+00:00,1.002965799998492,ok,435,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,7.065000000000001e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0260,1,2026-12-26T00:48:25.079706+00:00,0.5961886001750827,ok,292,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.98e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0277,1,2026-12-26T00:48:26.213632+00:00,0.9832938001491129,ok,276,0,10,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,4.74e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0134,1,2026-12-26T00:48:28.519609+00:00,0.653377499897033,ok,405,256,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,2.8517999999999997e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0102,1,2026-12-26T00:48:33.144051+00:00,0.7382676000706851,ok,398,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.51e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0131,1,2026-12-26T00:48:34.439007+00:00,0.6243382999673486,ok,393,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.434999999999999e-05,"[0.15, 0.003, 0.6]"
+deepseek,ozon-test-0179,1,2026-12-26T00:48:36.554610+00:00,0.6011041002348065,ok,426,0,9,deepseek-flash,,73542ed2c8053d571c85d712aa4ac397,6.929999999999999e-05,"[0.15, 0.003, 0.6]"

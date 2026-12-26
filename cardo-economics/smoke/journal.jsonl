@@ -1,0 +1,1 @@
+{"answer": null, "calls": [{"attempt": 1, "seconds": 0.17907240008935332, "status": "http_403", "utc": "2026-12-26T00:17:58.750310+00:00"}], "id": "ozon-dev-0064", "model": "oss", "payload_sha256": "efbcd9d09e53c44bb7be230794b59e69df4fbf7725ed75887efe96d723f59bcb", "scenario": "attribute_values", "seconds": 0.1791216996498406, "solved": false, "status": "http_403"}
